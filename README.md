@@ -71,3 +71,4 @@ Open a pull request
 📜 License
 This project is open-source under the MIT License.
 
+"This PR is for practicing GitHub workflow using AI-Medical-Diagnosis repo for GSoC 2026" 
